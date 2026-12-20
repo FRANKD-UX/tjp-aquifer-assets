@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 112" role="img" aria-label="Provisional TJP Aquifer droplet mark">
+<defs><linearGradient id="a" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#0088cc"/><stop offset="1" stop-color="#41e7fa"/></linearGradient></defs>
+<path fill="url(#a)" fill-rule="evenodd" d="M48 3C36 28 8 48 8 72a40 40 0 0 0 80 0C88 48 60 28 48 3Zm0 28c10 18 24 29 24 42a24 24 0 0 1-48 0c0-13 14-24 24-42Z"/>
+<path d="M24 77c4 14 17 21 28 17" stroke="#b8f5ff" stroke-width="4" stroke-linecap="round" fill="none"/>
+</svg>
